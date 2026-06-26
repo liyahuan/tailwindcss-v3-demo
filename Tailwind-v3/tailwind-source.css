@@ -1,0 +1,6 @@
+@tailwind base;
+/* 嫁接到已有项目里面，不要baes */
+@tailwind components;
+@tailwind utilities;
+/* @import "tailwindcss"  prefix(tw); */
+/* 去掉base后，border就没有默认的样式了，写起来很费劲 */

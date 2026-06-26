@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="../../tailwind-build.css">
+    </head>
+    <body class="tw:px-4">
+        <h3 class="tw-text-2xl">Hello World</h3>    
+        <p></p>
+        <script></script>
+        <div class="w-[320px] mx-auto my-4 space-y-4">
+        <h4 class="text-2xl">Shipping Info</h4>
+        <div class="space-y-1.5 group is-error">
+            <div class="flex justify-between">
+                <label class="text-sm text-secondary block font-semibold group-[.is-error]:text-error">User Name<sup>*</sup></label>
+            </div>
+            <input type="text" placeholder="enter your user name" class="appearance-none text-base leading-6  text-primary p-2 h-[40px] border rounded-none!
+            border-[rgba(193,198,214,0.40)] block w-full outline-none group-[.is-error]:border-error group-[.is-error]:bg-error-bg
+            read-only:pointer-events-none read-only:focus-within-select-none read-only:focus-within:outline-none read-only:focus-within:offset-none">
+            <p class="text-error hidden group-[.is-error]:block">please enter correct message</p>
+        </div>
+        <div class="space-y-1.5 group">
+            <div class="flex justify-between">
+                <label class="text-sm text-secondary block font-semibold group-[.is-error]:text-error">Email<sup>*</sup></label>
+            </div>
+            <input type="text" placeholder="enter your email" class="appearance-none text-base leading-6  text-primary p-2 h-[40px] border
+            border-[rgba(193,198,214,0.40)] block w-full outline-none group-[.is-error]:border-error group-[.is-error]:bg-error-bg
+            read-only:pointer-events-none read-only:select-none read-only:focus:outline-none">
+            <p class="text-error hidden group-[.is-error]:block">please enter correct message</p>
+            </div>
+            
+            <div class="my-5 flex gap-x-4">
+            <div class="flex items-center gap-x-1.5"><span class="order-last">Yes</span>
+                <input checked class="w-4 h-4 peer" hidden="" id="default-radio3" name="valuex" type="radio">
+                <label class="relative flex items-center justify-center p-0.5
+                            peer-checked:before:hidden
+                            before:block before:absolute before:w-full
+                            before:h-full before:bg-white peer-checked:bg-blue
+                            size-4 cursor-pointer border-2
+                            border-[rgba(193,198,214,0.40)] rounded-full overflow-hidden"
+                    for="default-radio3">
+                <span class="block bg-white rounded-full size-1.5"></span>
+                </label>
+            </div>
+            <div class="flex items-center gap-x-1.5"><span class="order-last">No</span>
+                <input class="w-4 h-4 peer" hidden="" id="default-radio4" name="valuex" type="radio">
+                <label class="relative flex items-center justify-center p-0.5
+                            peer-checked:before:hidden
+                            before:block before:absolute before:w-full
+                            before:h-full before:bg-white peer-checked:bg-blue
+                            size-4 cursor-pointer border-2
+                            border-[rgba(193,198,214,0.40)] rounded-full overflow-hidden"
+                    for="default-radio4">
+                <span class="block bg-white rounded-full size-1.5"></span>
+                </label>
+            </div>
+            </div>
+
+
+        </div>
+
+    </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "tailwind-prefix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tailwindserve": "npx tailwindcss -i tailwind-source.css -o tailwind-build.css --watch",
+    "serves": "browser-sync start --port 3000 --server --startPath ./src/html --no-ghost-mode"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "prettier": "^3.3.3",
+    "prettier-plugin-tailwindcss": "^0.6.8",
+    "tailwindcss": "^3.4.17"
+  }
+}
